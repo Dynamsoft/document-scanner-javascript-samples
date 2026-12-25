@@ -110,5 +110,5 @@ If you fork the demo, you can delete the `deployment/` directory and the two lin
 
 ## SDK API reference
 
-- [User guide](https://www.dynamsoft.com/mobile-document-scanner/docs/web/guides/index.html)
-- [`DocumentScanner` API](https://www.dynamsoft.com/mobile-document-scanner/docs/web/api-reference/index.html)
+- [User guide](https://www.dynamsoft.com/mobile-document-scanner/docs/web/guide/index.html)
+- [`DocumentScanner` API](https://www.dynamsoft.com/mobile-document-scanner/docs/web/api/index.html)
